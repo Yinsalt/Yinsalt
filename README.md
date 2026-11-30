@@ -1,5 +1,4 @@
-# Hi, I'm Yinsalt
-
+# Welcome to my GitHub profile! Feel free to explore my repositories and projects.
 I work with neural networks, from classic deep learning to spiking neural networks (SNNs) and neuromorphic simulation. Much of it is about prediction: time series, reinforcement learning agents, vision models.
 
 Right now I'm building tutorials that explain AI from the ground up, with every model implemented from scratch. Next up: NLP and LLM engineering.
